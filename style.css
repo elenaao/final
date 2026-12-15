@@ -1,0 +1,209 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #fbf6f1;
+    color: #2b2b33;
+    font-family: Georgia, serif;
+    line-height: 1.6;
+}
+
+a {
+    color: #0f1412cb;
+}
+
+h2, h3 {
+    color: #3f4a6b;
+    font-family: Georgia, serif;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* Header and menu */
+#site-header {
+    background-color: #3f4a6b;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 16px;
+}
+
+#site-header h1 {
+    margin: 0 0 8px;
+    font-family: Georgia, serif;
+    letter-spacing: 6px;
+}
+
+#site-header ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#site-header a {
+    display: block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+#site-header a:hover,
+#site-header a:focus {
+    background-color: #c4e8c7;
+    color: #3f4a6b;
+}
+
+/* Centered page content */
+.content {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 32px 20px;
+    flex: 1;
+}
+
+.card {
+    background-color: #ffffff;
+    border-top: 4px solid #c4e8c7;
+    border-radius: 10px;
+    padding: 8px 24px;
+    margin-bottom: 24px;
+}
+
+/* Homepage: photo on the left, text on the right */
+.intro {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    margin-bottom: 32px;
+    font-family: Georgia, serif;
+    
+}
+
+.selfie {
+    width: 45%;
+}
+
+.desc {
+    flex: 1;
+    font-family: Georgia, serif;
+}
+
+/* About Me */
+.story {
+    display: flow-root;
+    margin-bottom: 32px;
+    font-family: Georgia, serif;
+}
+
+.story img {
+    float: left;
+    width: 40%;
+    margin: 0 24px 12px 0;
+}
+
+.story:nth-of-type(even) img {
+    float: right;
+    margin: 0 0 12px 24px;
+}
+
+/* My Interests */
+.interests {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* My Resume: divs formatted like a table */
+.resume {
+    display: table;
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    margin-bottom: 24px;
+}
+
+.row {
+    display: table-row;
+}
+
+.date,
+.details {
+    display: table-cell;
+    border: 1px solid #c4e8c7;
+    padding: 8px 16px;
+    vertical-align: top;
+}
+
+.date {
+    width: 25%;
+    background-color: #c4e8c7;
+    border-bottom-color: #ffffff;
+    font-weight: bold;
+}
+
+/* My Photos */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.gallery figure {
+    margin: 0;
+    padding: 12px;
+    background-color: #ffffff;
+    border-radius: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+figcaption {
+    margin-top: 8px;
+    text-align: center;
+}
+
+/* Footer */
+#site-footer {
+    background-color: #3f4a6b;
+    color: #ffffff;
+    text-align: center;
+    padding: 4px 16px;
+}
+
+/* Small screens */
+@media (max-width: 650px) {
+    .intro {
+        flex-direction: column;
+    }
+
+    .selfie,
+    .story img,
+    .story:nth-of-type(even) img {
+        float: none;
+        width: 100%;
+    }
+
+    .interests,
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
